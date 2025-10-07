@@ -1,0 +1,891 @@
+digraph {
+	rankdir=LR
+	gate_nww [label=AND fillcolor=lightblue shape=box style=filled]
+	y30 -> gate_nww
+	x30 -> gate_nww
+	gate_nww -> nww
+	gate_smg [label=AND fillcolor=lightblue shape=box style=filled]
+	vbw -> gate_smg
+	qhp -> gate_smg
+	gate_smg -> smg
+	gate_ngj [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	mwj -> gate_ngj
+	pmq -> gate_ngj
+	gate_ngj -> ngj
+	gate_wrc [label=AND fillcolor=lightblue shape=box style=filled]
+	x19 -> gate_wrc
+	y19 -> gate_wrc
+	gate_wrc -> wrc
+	gate_z13 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	hnt -> gate_z13
+	wnj -> gate_z13
+	gate_z13 -> z13
+	gate_z41 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	dsb -> gate_z41
+	rgt -> gate_z41
+	gate_z41 -> z41
+	gate_fkm [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	hqg -> gate_fkm
+	cff -> gate_fkm
+	gate_fkm -> fkm
+	gate_z25 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	tsw -> gate_z25
+	vst -> gate_z25
+	gate_z25 -> z25
+	gate_smm [label=AND fillcolor=lightblue shape=box style=filled]
+	x14 -> gate_smm
+	y14 -> gate_smm
+	gate_smm -> smm
+	gate_fhw [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	npr -> gate_fhw
+	jnh -> gate_fhw
+	gate_fhw -> fhw
+	gate_fmk [label=AND fillcolor=lightblue shape=box style=filled]
+	stg -> gate_fmk
+	trp -> gate_fmk
+	gate_fmk -> fmk
+	gate_rkt [label=AND fillcolor=lightblue shape=box style=filled]
+	y05 -> gate_rkt
+	x05 -> gate_rkt
+	gate_rkt -> rkt
+	gate_gsg [label=AND fillcolor=lightblue shape=box style=filled]
+	y22 -> gate_gsg
+	x22 -> gate_gsg
+	gate_gsg -> gsg
+	gate_wmd [label=AND fillcolor=lightblue shape=box style=filled]
+	ftt -> gate_wmd
+	mcb -> gate_wmd
+	gate_wmd -> wmd
+	gate_vdw [label=AND fillcolor=lightblue shape=box style=filled]
+	ngq -> gate_vdw
+	cgm -> gate_vdw
+	gate_vdw -> vdw
+	gate_rdt [label=AND fillcolor=lightblue shape=box style=filled]
+	kpt -> gate_rdt
+	prr -> gate_rdt
+	gate_rdt -> rdt
+	gate_z33 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	rqf -> gate_z33
+	grt -> gate_z33
+	gate_z33 -> z33
+	gate_nkc [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	x24 -> gate_nkc
+	y24 -> gate_nkc
+	gate_nkc -> nkc
+	gate_hkt [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	hbq -> gate_hkt
+	twj -> gate_hkt
+	gate_hkt -> hkt
+	gate_wts [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	rkt -> gate_wts
+	ckj -> gate_wts
+	gate_wts -> wts
+	gate_pmq [label=AND fillcolor=lightblue shape=box style=filled]
+	x04 -> gate_pmq
+	y04 -> gate_pmq
+	gate_pmq -> pmq
+	gate_bpn [label=AND fillcolor=lightblue shape=box style=filled]
+	y16 -> gate_bpn
+	x16 -> gate_bpn
+	gate_bpn -> bpn
+	gate_prr [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	x08 -> gate_prr
+	y08 -> gate_prr
+	gate_prr -> prr
+	gate_z09 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	kmk -> gate_z09
+	qvw -> gate_z09
+	gate_z09 -> z09
+	gate_cgm [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	jwd -> gate_cgm
+	ssg -> gate_cgm
+	gate_cgm -> cgm
+	gate_hsf [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	mdm -> gate_hsf
+	cwb -> gate_hsf
+	gate_hsf -> hsf
+	gate_thv [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	y03 -> gate_thv
+	x03 -> gate_thv
+	gate_thv -> thv
+	gate_kpt [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	jdb -> gate_kpt
+	btb -> gate_kpt
+	gate_kpt -> kpt
+	gate_jnh [label=AND fillcolor=lightblue shape=box style=filled]
+	kvp -> gate_jnh
+	pcv -> gate_jnh
+	gate_jnh -> jnh
+	gate_tmk [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	fff -> gate_tmk
+	pgr -> gate_tmk
+	gate_tmk -> tmk
+	gate_z34 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	hkt -> gate_z34
+	qrn -> gate_z34
+	gate_z34 -> z34
+	gate_bfq [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	ntr -> gate_bfq
+	gcc -> gate_bfq
+	gate_bfq -> bfq
+	gate_ngq [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	y37 -> gate_ngq
+	x37 -> gate_ngq
+	gate_ngq -> ngq
+	gate_pnj [label=AND fillcolor=lightblue shape=box style=filled]
+	cbj -> gate_pnj
+	fnf -> gate_pnj
+	gate_pnj -> pnj
+	gate_kvp [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	btw -> gate_kvp
+	gsg -> gate_kvp
+	gate_kvp -> kvp
+	gate_z26 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	cbj -> gate_z26
+	fnf -> gate_z26
+	gate_z26 -> z26
+	gate_z20 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	scv -> gate_z20
+	mbp -> gate_z20
+	gate_z20 -> z20
+	gate_spj [label=AND fillcolor=lightblue shape=box style=filled]
+	hhd -> gate_spj
+	qrt -> gate_spj
+	gate_spj -> spj
+	gate_mbp [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	y20 -> gate_mbp
+	x20 -> gate_mbp
+	gate_mbp -> mbp
+	gate_z00 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	y00 -> gate_z00
+	x00 -> gate_z00
+	gate_z00 -> z00
+	gate_tbg [label=AND fillcolor=lightblue shape=box style=filled]
+	swn -> gate_tbg
+	jkm -> gate_tbg
+	gate_tbg -> tbg
+	gate_wgm [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	kps -> gate_wgm
+	wvq -> gate_wgm
+	gate_wgm -> wgm
+	gate_dcp [label=AND fillcolor=lightblue shape=box style=filled]
+	x43 -> gate_dcp
+	y43 -> gate_dcp
+	gate_dcp -> dcp
+	gate_z44 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	tfj -> gate_z44
+	bcg -> gate_z44
+	gate_z44 -> z44
+	gate_vrh [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	x06 -> gate_vrh
+	y06 -> gate_vrh
+	gate_vrh -> vrh
+	gate_gbs [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	y21 -> gate_gbs
+	x21 -> gate_gbs
+	gate_gbs -> gbs
+	gate_stt [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	x04 -> gate_stt
+	y04 -> gate_stt
+	gate_stt -> stt
+	gate_fnd [label=AND fillcolor=lightblue shape=box style=filled]
+	x44 -> gate_fnd
+	y44 -> gate_fnd
+	gate_fnd -> fnd
+	gate_qvw [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	mkj -> gate_qvw
+	rdt -> gate_qvw
+	gate_qvw -> qvw
+	gate_z11 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	nvc -> gate_z11
+	tgd -> gate_z11
+	gate_z11 -> z11
+	gate_qdd [label=AND fillcolor=lightblue shape=box style=filled]
+	hkt -> gate_qdd
+	qrn -> gate_qdd
+	gate_qdd -> qdd
+	gate_z06 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	wts -> gate_z06
+	vrh -> gate_z06
+	gate_z06 -> z06
+	gate_z16 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	hdg -> gate_z16
+	qpj -> gate_z16
+	gate_z16 -> z16
+	gate_ckj [label=AND fillcolor=lightblue shape=box style=filled]
+	ngj -> gate_ckj
+	pqj -> gate_ckj
+	gate_ckj -> ckj
+	gate_pgr [label=AND fillcolor=lightblue shape=box style=filled]
+	x21 -> gate_pgr
+	y21 -> gate_pgr
+	gate_pgr -> pgr
+	gate_svq [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	y22 -> gate_svq
+	x22 -> gate_svq
+	gate_svq -> svq
+	gate_bng [label=AND fillcolor=lightblue shape=box style=filled]
+	y39 -> gate_bng
+	x39 -> gate_bng
+	gate_bng -> bng
+	gate_tst [label=AND fillcolor=lightblue shape=box style=filled]
+	y11 -> gate_tst
+	x11 -> gate_tst
+	gate_tst -> tst
+	gate_vvr [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	kqm -> gate_vvr
+	vdw -> gate_vvr
+	gate_vvr -> vvr
+	gate_nhg [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	y15 -> gate_nhg
+	x15 -> gate_nhg
+	gate_nhg -> nhg
+	gate_wvq [label=AND fillcolor=lightblue shape=box style=filled]
+	rfw -> gate_wvq
+	qnw -> gate_wvq
+	gate_wvq -> wvq
+	gate_jss [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	x18 -> gate_jss
+	y18 -> gate_jss
+	gate_jss -> jss
+	gate_nts [label=AND fillcolor=lightblue shape=box style=filled]
+	jmh -> gate_nts
+	pfb -> gate_nts
+	gate_nts -> nts
+	gate_wnj [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	fmk -> gate_wnj
+	dbr -> gate_wnj
+	gate_wnj -> wnj
+	gate_nmb [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	y14 -> gate_nmb
+	x14 -> gate_nmb
+	gate_nmb -> nmb
+	gate_hbq [label=AND fillcolor=lightblue shape=box style=filled]
+	grt -> gate_hbq
+	rqf -> gate_hbq
+	gate_hbq -> hbq
+	gate_mdg [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	rrb -> gate_mdg
+	dpj -> gate_mdg
+	gate_mdg -> mdg
+	gate_gcc [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	jcb -> gate_gcc
+	pnj -> gate_gcc
+	gate_gcc -> gcc
+	gate_stg [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	tst -> gate_stg
+	jnn -> gate_stg
+	gate_stg -> stg
+	gate_jtb [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	y43 -> gate_jtb
+	x43 -> gate_jtb
+	gate_jtb -> jtb
+	gate_vrj [label=AND fillcolor=lightblue shape=box style=filled]
+	x10 -> gate_vrj
+	y10 -> gate_vrj
+	gate_vrj -> vrj
+	gate_rfv [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	y36 -> gate_rfv
+	x36 -> gate_rfv
+	gate_rfv -> rfv
+	gate_z18 [label=AND fillcolor=lightblue shape=box style=filled]
+	jss -> gate_z18
+	mdg -> gate_z18
+	gate_z18 -> z18
+	gate_z10 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	wvn -> gate_z10
+	trw -> gate_z10
+	gate_z10 -> z10
+	gate_bfs [label=AND fillcolor=lightblue shape=box style=filled]
+	y03 -> gate_bfs
+	x03 -> gate_bfs
+	gate_bfs -> bfs
+	gate_mcs [label=AND fillcolor=lightblue shape=box style=filled]
+	vrh -> gate_mcs
+	wts -> gate_mcs
+	gate_mcs -> mcs
+	gate_bdp [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	hnv -> gate_bdp
+	rbm -> gate_bdp
+	gate_bdp -> bdp
+	gate_z31 [label=AND fillcolor=lightblue shape=box style=filled]
+	y31 -> gate_z31
+	x31 -> gate_z31
+	gate_z31 -> z31
+	gate_fnf [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	y26 -> gate_fnf
+	x26 -> gate_fnf
+	gate_fnf -> fnf
+	gate_mkj [label=AND fillcolor=lightblue shape=box style=filled]
+	x08 -> gate_mkj
+	y08 -> gate_mkj
+	gate_mkj -> mkj
+	gate_gck [label=AND fillcolor=lightblue shape=box style=filled]
+	y34 -> gate_gck
+	x34 -> gate_gck
+	gate_gck -> gck
+	gate_qnw [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	x35 -> gate_qnw
+	y35 -> gate_qnw
+	gate_qnw -> qnw
+	gate_qdw [label=AND fillcolor=lightblue shape=box style=filled]
+	wnj -> gate_qdw
+	hnt -> gate_qdw
+	gate_qdw -> qdw
+	gate_vbw [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	y32 -> gate_vbw
+	x32 -> gate_vbw
+	gate_vbw -> vbw
+	gate_tsw [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	y25 -> gate_tsw
+	x25 -> gate_tsw
+	gate_tsw -> tsw
+	gate_qrn [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	x34 -> gate_qrn
+	y34 -> gate_qrn
+	gate_qrn -> qrn
+	gate_pqj [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	y05 -> gate_pqj
+	x05 -> gate_pqj
+	gate_pqj -> pqj
+	gate_hdg [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	ckp -> gate_hdg
+	wbt -> gate_hdg
+	gate_hdg -> hdg
+	gate_pph [label=AND fillcolor=lightblue shape=box style=filled]
+	gcc -> gate_pph
+	ntr -> gate_pph
+	gate_pph -> pph
+	gate_rgt [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	dnr -> gate_rgt
+	nhq -> gate_rgt
+	gate_rgt -> rgt
+	gate_pch [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	dhg -> gate_pch
+	bpn -> gate_pch
+	gate_pch -> pch
+	gate_nvc [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	vrj -> gate_nvc
+	cvp -> gate_nvc
+	gate_nvc -> nvc
+	gate_z17 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	pbr -> gate_z17
+	pch -> gate_z17
+	gate_z17 -> z17
+	gate_pcv [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	x23 -> gate_pcv
+	y23 -> gate_pcv
+	gate_pcv -> pcv
+	gate_hkh [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	fqh -> gate_hkh
+	ctc -> gate_hkh
+	gate_hkh -> hkh
+	gate_dnr [label=AND fillcolor=lightblue shape=box style=filled]
+	y40 -> gate_dnr
+	x40 -> gate_dnr
+	gate_dnr -> dnr
+	gate_hnt [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	x13 -> gate_hnt
+	y13 -> gate_hnt
+	gate_hnt -> hnt
+	gate_hnv [label=AND fillcolor=lightblue shape=box style=filled]
+	fkm -> gate_hnv
+	hvb -> gate_hnv
+	gate_hnv -> hnv
+	gate_mkq [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	y28 -> gate_mkq
+	x28 -> gate_mkq
+	gate_mkq -> mkq
+	gate_swn [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	hrh -> gate_swn
+	vtn -> gate_swn
+	gate_swn -> swn
+	gate_z12 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	stg -> gate_z12
+	trp -> gate_z12
+	gate_z12 -> z12
+	gate_ngb [label=AND fillcolor=lightblue shape=box style=filled]
+	nkc -> gate_ngb
+	fhw -> gate_ngb
+	gate_ngb -> ngb
+	gate_z05 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	ngj -> gate_z05
+	pqj -> gate_z05
+	gate_z05 -> z05
+	gate_twj [label=AND fillcolor=lightblue shape=box style=filled]
+	x33 -> gate_twj
+	y33 -> gate_twj
+	gate_twj -> twj
+	gate_rfw [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	qdd -> gate_rfw
+	gck -> gate_rfw
+	gate_rfw -> rfw
+	gate_z07 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	swp -> gate_z07
+	fcs -> gate_z07
+	gate_z07 -> z07
+	gate_jwd [label=AND fillcolor=lightblue shape=box style=filled]
+	rfv -> gate_jwd
+	wgm -> gate_jwd
+	gate_jwd -> jwd
+	gate_z45 [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	fnd -> gate_z45
+	scp -> gate_z45
+	gate_z45 -> z45
+	gate_z40 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	vbm -> gate_z40
+	qqb -> gate_z40
+	gate_z40 -> z40
+	gate_mkh [label=AND fillcolor=lightblue shape=box style=filled]
+	x13 -> gate_mkh
+	y13 -> gate_mkh
+	gate_mkh -> mkh
+	gate_btw [label=AND fillcolor=lightblue shape=box style=filled]
+	svq -> gate_btw
+	tmk -> gate_btw
+	gate_btw -> btw
+	gate_rrb [label=AND fillcolor=lightblue shape=box style=filled]
+	pbr -> gate_rrb
+	pch -> gate_rrb
+	gate_rrb -> rrb
+	gate_z39 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	hsf -> gate_z39
+	bng -> gate_z39
+	gate_z39 -> z39
+	gate_nwj [label=AND fillcolor=lightblue shape=box style=filled]
+	x32 -> gate_nwj
+	y32 -> gate_nwj
+	gate_nwj -> nwj
+	gate_qqb [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	x40 -> gate_qqb
+	y40 -> gate_qqb
+	gate_qqb -> qqb
+	gate_cwb [label=AND fillcolor=lightblue shape=box style=filled]
+	y38 -> gate_cwb
+	x38 -> gate_cwb
+	gate_cwb -> cwb
+	gate_z24 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	fhw -> gate_z24
+	nkc -> gate_z24
+	gate_z24 -> z24
+	gate_z08 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	kpt -> gate_z08
+	prr -> gate_z08
+	gate_z08 -> z08
+	gate_dpj [label=AND fillcolor=lightblue shape=box style=filled]
+	y17 -> gate_dpj
+	x17 -> gate_dpj
+	gate_dpj -> dpj
+	gate_z42 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	swn -> gate_z42
+	jkm -> gate_z42
+	gate_z42 -> z42
+	gate_nhq [label=AND fillcolor=lightblue shape=box style=filled]
+	vbm -> gate_nhq
+	qqb -> gate_nhq
+	gate_nhq -> nhq
+	gate_z19 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	pfb -> gate_z19
+	jmh -> gate_z19
+	gate_z19 -> z19
+	gate_mdm [label=AND fillcolor=lightblue shape=box style=filled]
+	vvr -> gate_mdm
+	crj -> gate_mdm
+	gate_mdm -> mdm
+	gate_hvb [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	y02 -> gate_hvb
+	x02 -> gate_hvb
+	gate_hvb -> hvb
+	gate_vsd [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	mkh -> gate_vsd
+	qdw -> gate_vsd
+	gate_vsd -> vsd
+	gate_hmt [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	mdg -> gate_hmt
+	jss -> gate_hmt
+	gate_hmt -> hmt
+	gate_ssg [label=AND fillcolor=lightblue shape=box style=filled]
+	x36 -> gate_ssg
+	y36 -> gate_ssg
+	gate_ssg -> ssg
+	gate_prp [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	csh -> gate_prp
+	smm -> gate_prp
+	gate_prp -> prp
+	gate_jqj [label=AND fillcolor=lightblue shape=box style=filled]
+	y20 -> gate_jqj
+	x20 -> gate_jqj
+	gate_jqj -> jqj
+	gate_ftt [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	y29 -> gate_ftt
+	x29 -> gate_ftt
+	gate_ftt -> ftt
+	gate_krb [label=AND fillcolor=lightblue shape=box style=filled]
+	y24 -> gate_krb
+	x24 -> gate_krb
+	gate_krb -> krb
+	gate_z14 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	vsd -> gate_z14
+	nmb -> gate_z14
+	gate_z14 -> z14
+	gate_fcs [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	x07 -> gate_fcs
+	y07 -> gate_fcs
+	gate_fcs -> fcs
+	gate_kqm [label=AND fillcolor=lightblue shape=box style=filled]
+	x37 -> gate_kqm
+	y37 -> gate_kqm
+	gate_kqm -> kqm
+	gate_wvn [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	y10 -> gate_wvn
+	x10 -> gate_wvn
+	gate_wvn -> wvn
+	gate_z15 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	nhg -> gate_z15
+	prp -> gate_z15
+	gate_z15 -> z15
+	gate_z36 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	wgm -> gate_z36
+	rfv -> gate_z36
+	gate_z36 -> z36
+	gate_vst [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	ngb -> gate_vst
+	krb -> gate_vst
+	gate_vst -> vst
+	gate_ctc [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	nww -> gate_ctc
+	spj -> gate_ctc
+	gate_ctc -> ctc
+	gate_qfq [label=AND fillcolor=lightblue shape=box style=filled]
+	qvw -> gate_qfq
+	kmk -> gate_qfq
+	gate_qfq -> qfq
+	gate_z29 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	mcb -> gate_z29
+	ftt -> gate_z29
+	gate_z29 -> z29
+	gate_mwj [label=AND fillcolor=lightblue shape=box style=filled]
+	stt -> gate_mwj
+	cmh -> gate_mwj
+	gate_mwj -> mwj
+	gate_ckp [label=AND fillcolor=lightblue shape=box style=filled]
+	prp -> gate_ckp
+	nhg -> gate_ckp
+	gate_ckp -> ckp
+	gate_trp [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	y12 -> gate_trp
+	x12 -> gate_trp
+	gate_trp -> trp
+	gate_npr [label=AND fillcolor=lightblue shape=box style=filled]
+	y23 -> gate_npr
+	x23 -> gate_npr
+	gate_npr -> npr
+	gate_scv [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	nts -> gate_scv
+	wrc -> gate_scv
+	gate_scv -> scv
+	gate_z43 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	jtb -> gate_z43
+	bkf -> gate_z43
+	gate_z43 -> z43
+	gate_tpm [label=AND fillcolor=lightblue shape=box style=filled]
+	mbp -> gate_tpm
+	scv -> gate_tpm
+	gate_tpm -> tpm
+	gate_sgt [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	x01 -> gate_sgt
+	y01 -> gate_sgt
+	gate_sgt -> sgt
+	gate_swp [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	mcs -> gate_swp
+	jwh -> gate_swp
+	gate_swp -> swp
+	gate_z28 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	mkq -> gate_z28
+	bfq -> gate_z28
+	gate_z28 -> z28
+	gate_rjt [label=AND fillcolor=lightblue shape=box style=filled]
+	fqh -> gate_rjt
+	ctc -> gate_rjt
+	gate_rjt -> rjt
+	gate_z35 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	rfw -> gate_z35
+	qnw -> gate_z35
+	gate_z35 -> z35
+	gate_tgd [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	x11 -> gate_tgd
+	y11 -> gate_tgd
+	gate_tgd -> tgd
+	gate_rvq [label=AND fillcolor=lightblue shape=box style=filled]
+	thv -> gate_rvq
+	bdp -> gate_rvq
+	gate_rvq -> rvq
+	gate_jwh [label=AND fillcolor=lightblue shape=box style=filled]
+	y06 -> gate_jwh
+	x06 -> gate_jwh
+	gate_jwh -> jwh
+	gate_jcr [label=AND fillcolor=lightblue shape=box style=filled]
+	y18 -> gate_jcr
+	x18 -> gate_jcr
+	gate_jcr -> jcr
+	gate_pdc [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	tpm -> gate_pdc
+	jqj -> gate_pdc
+	gate_pdc -> pdc
+	gate_z04 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	stt -> gate_z04
+	cmh -> gate_z04
+	gate_z04 -> z04
+	gate_hqg [label=AND fillcolor=lightblue shape=box style=filled]
+	x01 -> gate_hqg
+	y01 -> gate_hqg
+	gate_hqg -> hqg
+	gate_trw [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	qfq -> gate_trw
+	spq -> gate_trw
+	gate_trw -> trw
+	gate_z02 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	fkm -> gate_z02
+	hvb -> gate_z02
+	gate_z02 -> z02
+	gate_dsb [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	x41 -> gate_dsb
+	y41 -> gate_dsb
+	gate_dsb -> dsb
+	gate_rbm [label=AND fillcolor=lightblue shape=box style=filled]
+	x02 -> gate_rbm
+	y02 -> gate_rbm
+	gate_rbm -> rbm
+	gate_z21 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	pdc -> gate_z21
+	gbs -> gate_z21
+	gate_z21 -> z21
+	gate_cmh [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	bfs -> gate_cmh
+	rvq -> gate_cmh
+	gate_cmh -> cmh
+	gate_dhg [label=AND fillcolor=lightblue shape=box style=filled]
+	hdg -> gate_dhg
+	qpj -> gate_dhg
+	gate_dhg -> dhg
+	gate_fqh [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	x31 -> gate_fqh
+	y31 -> gate_fqh
+	gate_fqh -> fqh
+	gate_jgn [label=AND fillcolor=lightblue shape=box style=filled]
+	vst -> gate_jgn
+	tsw -> gate_jgn
+	gate_jgn -> jgn
+	gate_pbr [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	y17 -> gate_pbr
+	x17 -> gate_pbr
+	gate_pbr -> pbr
+	gate_qpj [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	y16 -> gate_qpj
+	x16 -> gate_qpj
+	gate_qpj -> qpj
+	gate_pfb [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	hmt -> gate_pfb
+	jcr -> gate_pfb
+	gate_pfb -> pfb
+	gate_wbt [label=AND fillcolor=lightblue shape=box style=filled]
+	y15 -> gate_wbt
+	x15 -> gate_wbt
+	gate_wbt -> wbt
+	gate_z23 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	kvp -> gate_z23
+	pcv -> gate_z23
+	gate_z23 -> z23
+	gate_fjp [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	x39 -> gate_fjp
+	y39 -> gate_fjp
+	gate_fjp -> fjp
+	gate_jcb [label=AND fillcolor=lightblue shape=box style=filled]
+	y26 -> gate_jcb
+	x26 -> gate_jcb
+	gate_jcb -> jcb
+	gate_bcg [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	x44 -> gate_bcg
+	y44 -> gate_bcg
+	gate_bcg -> bcg
+	gate_jfp [label=AND fillcolor=lightblue shape=box style=filled]
+	x42 -> gate_jfp
+	y42 -> gate_jfp
+	gate_jfp -> jfp
+	gate_btb [label=AND fillcolor=lightblue shape=box style=filled]
+	y07 -> gate_btb
+	x07 -> gate_btb
+	gate_btb -> btb
+	gate_jnn [label=AND fillcolor=lightblue shape=box style=filled]
+	tgd -> gate_jnn
+	nvc -> gate_jnn
+	gate_jnn -> jnn
+	gate_grt [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	nwj -> gate_grt
+	smg -> gate_grt
+	gate_grt -> grt
+	gate_jdb [label=AND fillcolor=lightblue shape=box style=filled]
+	fcs -> gate_jdb
+	swp -> gate_jdb
+	gate_jdb -> jdb
+	gate_z27 [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	vgg -> gate_z27
+	pph -> gate_z27
+	gate_z27 -> z27
+	gate_z38 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	crj -> gate_z38
+	vvr -> gate_z38
+	gate_z38 -> z38
+	gate_cvp [label=AND fillcolor=lightblue shape=box style=filled]
+	trw -> gate_cvp
+	wvn -> gate_cvp
+	gate_cvp -> cvp
+	gate_tfj [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	dcp -> gate_tfj
+	dmk -> gate_tfj
+	gate_tfj -> tfj
+	gate_z03 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	bdp -> gate_z03
+	thv -> gate_z03
+	gate_z03 -> z03
+	gate_rqf [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	y33 -> gate_rqf
+	x33 -> gate_rqf
+	gate_rqf -> rqf
+	gate_qhp [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	hkh -> gate_qhp
+	rjt -> gate_qhp
+	gate_qhp -> qhp
+	gate_fff [label=AND fillcolor=lightblue shape=box style=filled]
+	gbs -> gate_fff
+	pdc -> gate_fff
+	gate_fff -> fff
+	gate_z22 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	svq -> gate_z22
+	tmk -> gate_z22
+	gate_z22 -> z22
+	gate_jmh [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	x19 -> gate_jmh
+	y19 -> gate_jmh
+	gate_jmh -> jmh
+	gate_scp [label=AND fillcolor=lightblue shape=box style=filled]
+	tfj -> gate_scp
+	bcg -> gate_scp
+	gate_scp -> scp
+	gate_kps [label=AND fillcolor=lightblue shape=box style=filled]
+	y35 -> gate_kps
+	x35 -> gate_kps
+	gate_kps -> kps
+	gate_mcb [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	qfw -> gate_mcb
+	pms -> gate_mcb
+	gate_mcb -> mcb
+	gate_spq [label=AND fillcolor=lightblue shape=box style=filled]
+	y09 -> gate_spq
+	x09 -> gate_spq
+	gate_spq -> spq
+	gate_csh [label=AND fillcolor=lightblue shape=box style=filled]
+	vsd -> gate_csh
+	nmb -> gate_csh
+	gate_csh -> csh
+	gate_qrt [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	y30 -> gate_qrt
+	x30 -> gate_qrt
+	gate_qrt -> qrt
+	gate_z01 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	rjr -> gate_z01
+	sgt -> gate_z01
+	gate_z01 -> z01
+	gate_z37 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	ngq -> gate_z37
+	cgm -> gate_z37
+	gate_z37 -> z37
+	gate_cff [label=AND fillcolor=lightblue shape=box style=filled]
+	rjr -> gate_cff
+	sgt -> gate_cff
+	gate_cff -> cff
+	gate_bkf [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	tbg -> gate_bkf
+	jfp -> gate_bkf
+	gate_bkf -> bkf
+	gate_vtn [label=AND fillcolor=lightblue shape=box style=filled]
+	rgt -> gate_vtn
+	dsb -> gate_vtn
+	gate_vtn -> vtn
+	gate_vgg [label=AND fillcolor=lightblue shape=box style=filled]
+	x27 -> gate_vgg
+	y27 -> gate_vgg
+	gate_vgg -> vgg
+	gate_dmk [label=AND fillcolor=lightblue shape=box style=filled]
+	jtb -> gate_dmk
+	bkf -> gate_dmk
+	gate_dmk -> dmk
+	gate_jkm [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	y42 -> gate_jkm
+	x42 -> gate_jkm
+	gate_jkm -> jkm
+	gate_qfw [label=AND fillcolor=lightblue shape=box style=filled]
+	x28 -> gate_qfw
+	y28 -> gate_qfw
+	gate_qfw -> qfw
+	gate_hhd [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	wmd -> gate_hhd
+	bsk -> gate_hhd
+	gate_hhd -> hhd
+	gate_tkf [label=AND fillcolor=lightblue shape=box style=filled]
+	bng -> gate_tkf
+	hsf -> gate_tkf
+	gate_tkf -> tkf
+	gate_kmk [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	y09 -> gate_kmk
+	x09 -> gate_kmk
+	gate_kmk -> kmk
+	gate_z32 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	qhp -> gate_z32
+	vbw -> gate_z32
+	gate_z32 -> z32
+	gate_cbj [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	hcp -> gate_cbj
+	jgn -> gate_cbj
+	gate_cbj -> cbj
+	gate_dbr [label=AND fillcolor=lightblue shape=box style=filled]
+	y12 -> gate_dbr
+	x12 -> gate_dbr
+	gate_dbr -> dbr
+	gate_rjr [label=AND fillcolor=lightblue shape=box style=filled]
+	y00 -> gate_rjr
+	x00 -> gate_rjr
+	gate_rjr -> rjr
+	gate_crj [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	y38 -> gate_crj
+	x38 -> gate_crj
+	gate_crj -> crj
+	gate_hrh [label=AND fillcolor=lightblue shape=box style=filled]
+	y41 -> gate_hrh
+	x41 -> gate_hrh
+	gate_hrh -> hrh
+	gate_bsk [label=AND fillcolor=lightblue shape=box style=filled]
+	y29 -> gate_bsk
+	x29 -> gate_bsk
+	gate_bsk -> bsk
+	gate_vbm [label=OR fillcolor=lightgreen shape=ellipse style=filled]
+	tkf -> gate_vbm
+	fjp -> gate_vbm
+	gate_vbm -> vbm
+	gate_z30 [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	qrt -> gate_z30
+	hhd -> gate_z30
+	gate_z30 -> z30
+	gate_hcp [label=AND fillcolor=lightblue shape=box style=filled]
+	y25 -> gate_hcp
+	x25 -> gate_hcp
+	gate_hcp -> hcp
+	gate_pms [label=AND fillcolor=lightblue shape=box style=filled]
+	bfq -> gate_pms
+	mkq -> gate_pms
+	gate_pms -> pms
+	gate_ntr [label=XOR fillcolor=lightcoral shape=diamond style=filled]
+	x27 -> gate_ntr
+	y27 -> gate_ntr
+	gate_ntr -> ntr
+}
